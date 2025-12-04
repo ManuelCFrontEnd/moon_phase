@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Moon Phase Visualizer</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="app-container">
+        <header>
+            <h1>LUNA</h1>
+            <p class="subtitle">Phase Visualizer</p>
+        </header>
+
+        <main>
+            <div class="moon-container">
+                <div class="moon">
+                    <div class="texture"></div>
+                    <div class="shadow"></div>
+                </div>
+            </div>
+
+            <div class="info-panel">
+                <h2 id="phase-name">Loading...</h2>
+                <div class="details-grid">
+                    <div class="detail-item">
+                        <span class="label">Illumination</span>
+                        <span class="value" id="illumination">--%</span>
+                    </div>
+                    <div class="detail-item">
+                        <span class="label">Age</span>
+                        <span class="value" id="moon-age">-- days</span>
+                    </div>
+                    <div class="detail-item">
+                        <span class="label">Distance</span>
+                        <span class="value" id="distance">-- km</span>
+                    </div>
+                    <div class="detail-item">
+                        <span class="label">Next Full Moon</span>
+                        <span class="value" id="next-full">--</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="controls">
+                <div class="date-picker-wrapper">
+                    <input type="date" id="date-picker">
+                    <button id="today-btn">Today</button>
+                </div>
+            </div>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
